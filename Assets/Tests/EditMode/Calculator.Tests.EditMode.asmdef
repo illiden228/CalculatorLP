@@ -1,0 +1,22 @@
+{
+  "name": "Calculator.Tests.EditMode",
+  "rootNamespace": "Calculator.Tests.EditMode",
+  "references": [
+    "Calculator.Runtime",
+    "Calculator.Infrastructure"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

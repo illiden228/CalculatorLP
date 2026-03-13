@@ -1,0 +1,21 @@
+{
+  "name": "App.Bootstrap",
+  "rootNamespace": "Calculator.App.Bootstrap",
+  "references": [
+    "VContainer",
+    "Calculator.Runtime",
+    "Calculator.Infrastructure",
+    "Calculator.Unity",
+    "Dialogs.Runtime",
+    "Dialogs.Unity"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
